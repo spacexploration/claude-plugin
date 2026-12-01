@@ -47,7 +47,7 @@ SPACEXPLORATION is a free commercial real estate listing site. Every read tool w
 
 `search_listings` returns `hits`, `facets` (counts per value, useful for suggesting refinements), `found`, `page`, and `last_page`. Pass `page` to page through results; there are 24 hits per page.
 
-Each hit carries a `hashid`, the listing page `url`, and two timestamps: `listed_at` (when it went live) and `updated_at` (when it last changed). Call `get_listing` with the `hashid` for the full record: pricing, every populated attribute with its label and unit, parcel and public-record data, photos, and documents. Broker contact details appear only when the caller is allowed to see them.
+Each hit carries a `hashid`, the listing page `url`, and two timestamps: `listed_at` (when it went live) and `updated_at` (when it last changed). Call `get_listing` with the `hashid` for the full listing: pricing, the broker's details, the county record for a sale, photos with what each shows, documents, and a short summary of the area. For the area in full (every hazard score, EPA records, demographics by age, income and industry), call `get_parcel` with its `parcel.hashid`. Broker contact details appear only when the caller is allowed to see them.
 
 Link the user to a listing with its `url`. Don't build the link yourself.
 
