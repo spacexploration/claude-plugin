@@ -1,0 +1,19 @@
+.claude-plugin/plugin.json
+  s_36edbf264f67a2::t_7e943937b8b51a 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "01ce49fbfab1c44c16413d9544bfa045c527505c",
+  "prompts": {},
+  "sessions": {
+    "s_36edbf264f67a2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0680aba0-0ede-4ece-abc8-d6a64034d710",
+        "model": "unknown"
+      },
+      "human_author": "Bogdan Kharchenko <scriptor@gmail.com>"
+    }
+  }
+}
