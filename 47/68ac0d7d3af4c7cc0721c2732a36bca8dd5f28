@@ -1,0 +1,27 @@
+.claude-plugin/plugin.json
+  s_85b26cc944e9fb::t_7f5c316003ee4d 4
+.cursor-plugin/plugin.json
+  s_85b26cc944e9fb::t_15de872f00cc5b 4
+plugin.json
+  s_85b26cc944e9fb::t_542b3296d1a161 4
+skills/author-listing/SKILL.md
+  s_85b26cc944e9fb::t_7107ddee7533c1 27,29,34
+skills/search-listings/SKILL.md
+  s_85b26cc944e9fb::t_c5ae04647d2838 50-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4768ac0d7d3af4c7cc0721c2732a36bca8dd5f28",
+  "prompts": {},
+  "sessions": {
+    "s_85b26cc944e9fb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5143b902-e385-4afc-85a5-908f2b9d057f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Bogdan Kharchenko <scriptor@gmail.com>"
+    }
+  }
+}
