@@ -47,7 +47,9 @@ SPACEXPLORATION is a free commercial real estate listing site. Every read tool w
 
 `search_listings` returns `hits`, `facets` (counts per value, useful for suggesting refinements), `found`, `page`, and `last_page`. Pass `page` to page through results; there are 24 hits per page.
 
-Each hit carries a `hashid`, the listing page `url`, and two timestamps: `listed_at` (when it went live) and `updated_at` (when it last changed). Call `get_listing` with the `hashid` for the full listing: pricing, the broker's details, the county record for a sale, photos with what each shows, documents, and a short summary of the area. For the area in full (every hazard score, EPA records, demographics by age, income and industry), call `get_parcel` with its `parcel.hashid`. Broker contact details appear only when the caller is allowed to see them.
+Each hit carries a `hashid`, the listing page `url`, and two timestamps: `listed_at` (when it went live) and `updated_at` (when it last changed). Call `get_listing` with the `hashid` for the full listing: pricing, the broker's details, the county record for a sale whose lister shows it, photos with what each shows, documents, and a short summary of the area. For the area in full (every hazard score, EPA records, demographics by age, income and industry), call `get_parcel` with its `parcel.hashid`. Broker contact details appear only when the caller is allowed to see them.
+
+Some listers keep the exact location private. Such a listing has no street address, ZIP code or `parcel.hashid`, and its coordinates are only the centre of a one-mile circle the property lies in. Give the user the town and the area, and send them to the listing's `inquire_url` to ask for the address.
 
 Link the user to a listing with its `url`. Don't build the link yourself.
 
