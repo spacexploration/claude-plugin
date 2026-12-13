@@ -1,6 +1,6 @@
 # SPACEXPLORATION plugin
 
-![SPACEXPLORATION](.claude-plugin/icon.png)
+![SPACEXPLORATION](assets/logo.png)
 
 [SPACEXPLORATION](https://spacexploration.com) is a free commercial real estate listing site: industrial, office, retail, multifamily, and land, for sale or lease, across the US. This plugin connects Claude, ChatGPT, Codex, Grok Bot, and Cursor to SPACEXPLORATION's remote MCP server and adds skills that teach them to use it well.
 
