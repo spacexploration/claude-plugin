@@ -1,0 +1,25 @@
+.claude-plugin/plugin.json
+  s_85b26cc944e9fb::t_883b07be26858f 4,14
+.cursor-plugin/plugin.json
+  s_85b26cc944e9fb::t_05812a90251954 4,18
+README.md
+  s_85b26cc944e9fb::t_6f3aebe4cc3f56 3
+plugin.json
+  s_85b26cc944e9fb::t_baa0b81b888768 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c1a921c58b98bf7c3432924830e23abc58d660df",
+  "prompts": {},
+  "sessions": {
+    "s_85b26cc944e9fb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5143b902-e385-4afc-85a5-908f2b9d057f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Bogdan Kharchenko <scriptor@gmail.com>"
+    }
+  }
+}
